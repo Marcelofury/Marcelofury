@@ -12,7 +12,7 @@
 
  
 
-# Hi, I'm BUTERA Marcel
+# Hi, I'm BUTERA Marcel -- [![committers.top badge](https://user-badge.committers.top/uganda/Marcelofury.svg)](https://user-badge.committers.top/uganda/Marrcelofury)
 
 Junior Software Tester|QA Engineer|Software Engineering Student | Full Stack Javascript Developer | Tech for Impact
 
