@@ -14,15 +14,15 @@
 
 # Hi, I'm BUTERA Marcel    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [![committers.top badge](https://user-badge.committers.top/uganda/Marcelofury.svg)](https://user-badge.committers.top/uganda/Marrcelofury)
 
-Junior Software Tester|QA Engineer|Software Engineering Student | Full Stack Javascript Developer | Tech for Impact
+Junior Software Tester|QA Engineer|Software Engineering Student | Full Stack Javascript and Java Developer | Tech for Impact
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Junior+Software+Tester;QUALITY+ASSURANCE+(QA)+ENGINEER;Software+Engineer;Full+Stack+Javascript+Developer;Learning+Every+Day;Tech+for+Impact;Open+to+Collaboration&center=true&width=900)
+![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Junior+Software+Tester;QUALITY+ASSURANCE+(QA)+ENGINEER;Software+Engineer;Full+Stack+Javascript+and+Java+Developer;Learning+Every+Day;Tech+for+Impact;Open+to+Collaboration&center=true&width=900)
 
 ---
 
 ## About Me
 
-- I’m a **Software Engineering** student and a **Fullstack Web Developer (MEVN STACK), Backend developer in Node/Express js and JAVA**.  
+- I’m a **Software Engineering** student and a **Fullstack Web Developer (MEVN STACK), Backend developer in Node/Express js and Springboot**.  
 I enjoy building practical solutions, learning deeply, and contributing to meaningful projects.
 - I'm also a **Junior Software Tester** and my main goal is to findout **defects** in system, make test scenarios and testcases, bug reports using tools like **Postman,Bruno , JIRA and SQL queries in the database.**
 
@@ -41,6 +41,8 @@ I enjoy building practical solutions, learning deeply, and contributing to meani
 ![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript)
 ![C](https://img.shields.io/badge/C-000?style=for-the-badge&logo=c)
 ![Java](https://img.shields.io/badge/Java-000?style=for-the-badge&logo=openjdk)
+![Springboot](https://img.shields.io/badge/springboot-000000?style=for-the-badge&logo=springboot&logoColor=green)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Tools & Frameworks
 ![Git](https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git)
